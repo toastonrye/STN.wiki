@@ -14,9 +14,11 @@ These are the general, vague steps for creating scenarios.
 5. WIP - Once ready to share, I haven't done this myself yet. See the dev tutorial down below.
 
 ## Useful Resources
-[Item IDs](https://github.com/toastonrye/STN/wiki/Item-IDs)
+[1. Useful Tips](https://github.com/toastonrye/STN/wiki/1.-Useful-Tips)
 
-[Play Testing](https://github.com/toastonrye/STN/wiki/Play-Testing)
+[2. Item IDs](https://github.com/toastonrye/STN/wiki/2.-Item-IDs)
+
+[3. Play Testing](https://github.com/toastonrye/STN/wiki/3.-Play-Testing)
 
 ## Tutorials
 Survive the Nights - Scenario Creation (Steam Workshop) - A tutorial by the game developers, a2z (Interactive);

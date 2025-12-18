@@ -20,9 +20,10 @@ Useful Commands
 /lookup drop
 /lookup vehicle
 /trygive ammo
-/stats
-/givecat 3
-/info passive
+/givecat [2,3,4,etc]
+/info [passive, zombie, chicken, stag, etc]
+/help commands
+/help trygive
 
 See full list of commands at the offical wiki. I've only listed commands I found useful for making game scenarios.
 

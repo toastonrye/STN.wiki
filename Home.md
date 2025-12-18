@@ -1,3 +1,4 @@
+### Survive the Nights - Creating Scenarios
 ## What is a Scenario?
 Scenarios are templates used to create a new world save, they can be used to host a server or played solo. There are many different settings to adjust and tweak for scenarios, time/weather, loot, vehicles, zombies, hordes, fortifications, etc.
 

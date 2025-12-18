@@ -2,6 +2,8 @@
 ## What is a Scenario?
 Scenarios are templates used to create a new world save, they can be used to host a server or played solo. There are many different settings to adjust and tweak for scenarios, time/weather, loot, vehicles, zombies, hordes, fortifications, etc.
 
+You can also build fortifications, stash loot and vehicles around the map. After it's uploaded to the Steam Workshop other people can play it. A scenario is basically just sharing a game save, except you can't share the player's inventory.
+
 I think the best way to learn is to just boot up the game and start testing scenarios, this wiki is my attempt to gather useful information to help with making fun scenarios!
 
 ## Making a New Scenario

@@ -1,5 +1,3 @@
-I'm trying to consolidate information for making game scenarios.
-
 Tips
 - By default, making a new singleplayer world is a "local server" and you are the owner
 - A "local server owner" can't use admin commands. An owner is rank 3, admin is rank 2, etc

@@ -4,7 +4,9 @@ Welcome to my Survive the Nights wiki for making game scenarios.
 Scenarios are templates used to create a new world save, they can be used to host a server or played solo. There are many different settings to adjust and tweak for scenarios, time/weather, loot, vehicles, zombies, hordes, fortifications, etc. I think the best way to learn is to just boot up the game and start testing scenarios, this wiki is my attempt to gather useful information to help with making fun scenarios!
 
 ## Making a New Scenario
-The steps may change slightly in the future, I am writing this Dec 17'25 for v1.0.0.0 build 638.
+I am writing this Dec 17'25 for v1.0.0.0 build 638. This may change in future updates.
+These are the general, vague steps for creating scenarios.
+
 1. Boot up Survive the Nights, go to Play, then Create New World
 2. Pick a base scenario to build from, I like to start with the official Balanced Survival by the developers a2z.
 3. Give it a meaningful or interesting World Name, especially if you are making many scenarios to test various settings.

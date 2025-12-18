@@ -22,5 +22,15 @@ These are the general, vague steps for creating scenarios.
 Survive the Nights - Scenario Creation (Steam Workshop) - A tutorial by the game developers, a2z (Interactive);
 https://www.youtube.com/watch?v=1937vDftV0k
 
+## References & Resources
+I've pulled most of this information from the sources below:
+
+https://www.survivethenights.net/changelog
+
+https://store.steampowered.com/app/541300/Survive_the_Nights/
+
+https://survivethenights.fandom.com/wiki/Survive_the_Nights_Wiki
+
+https://www.youtube.com/@a2zInteractive
 
 

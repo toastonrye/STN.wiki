@@ -20,6 +20,10 @@ These are the general, vague steps for creating scenarios.
 
 [3. Play Testing](https://github.com/toastonrye/STN/wiki/3.-Play-Testing)
 
+[4. Windows Explorer](https://github.com/toastonrye/STN/wiki/4.-Windows-Explorer)
+
+[5. Bugs](https://github.com/toastonrye/STN/wiki/5.-Bugs)
+
 ## Tutorials
 Survive the Nights - Scenario Creation (Steam Workshop) - A tutorial by the game developers, a2z (Interactive);
 https://www.youtube.com/watch?v=1937vDftV0k

@@ -27,6 +27,8 @@ These are the general, vague steps for creating scenarios.
 
 [5. Bugs](https://github.com/toastonrye/STN/wiki/5.-Bugs)
 
+[6. Feature Requests](https://github.com/toastonrye/STN/wiki/6.-Feature-Requests)
+
 ## Tutorials
 Survive the Nights - Scenario Creation (Steam Workshop) - A tutorial by the game developers, a2z (Interactive);
 https://www.youtube.com/watch?v=1937vDftV0k
